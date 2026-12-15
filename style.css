@@ -598,11 +598,14 @@ footer {
 /* ===== Serralheria Arquitetônica ===== */
 
 .architectural-grid {
-    display: flex;
-    justify-content: center;
-    gap: 36px;
-    max-width: 1180px;
-    margin: 0 auto;
+    display: flex !important;
+    flex-direction: row !important;
+    justify-content: center !important;
+    align-items: stretch !important;
+    gap: 36px !important;
+    max-width: 1180px !important;
+    margin: 0 auto !important;
+    border: 5px solid red !important;
 }
 
 .architectural-grid .product-card {
