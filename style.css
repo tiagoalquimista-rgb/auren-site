@@ -630,7 +630,9 @@ footer {
 }
 
 @media (max-width: 900px) {
-  .architectural-grid {
-    grid-template-columns: 1fr;
-  }
+.architectural-grid {
+  display: grid !important;
+  grid-template-columns: repeat(3, 1fr) !important;
+  gap: 36px !important;
+  width: 100%;
 }
