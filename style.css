@@ -568,13 +568,6 @@ footer {
 
 /* ===== Aviso nas fotos de produto ===== */
 .product-img { position: relative; }
-.product-img::after {
-  content: 'Imagem ilustrativa';
-  position: absolute; right: 8px; bottom: 8px;
-  padding: 3px 8px;
-  background: rgba(20,20,20,0.7); color: #f3ede3;
-  font-size: 0.68rem; letter-spacing: 0.04em;
-}
 
 /* ===== Seções com duas peças: centralizadas ===== */
 @media (min-width: 901px) {
