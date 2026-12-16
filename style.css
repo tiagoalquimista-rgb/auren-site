@@ -598,8 +598,7 @@ footer {
     gap: 36px !important;
     max-width: 1180px !important;
     margin: 0 auto !important;
-    border: 5px solid red !important;
-}
+    }
 
 .architectural-grid .product-card {
     flex: 1;
